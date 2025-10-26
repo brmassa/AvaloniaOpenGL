@@ -1,0 +1,10 @@
+<Window xmlns="https://github.com/avaloniaui"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:local="clr-namespace:AvaloniaOpenGLSimple"
+  x:Class="AvaloniaOpenGLSimple.MainWindow"
+  Width="800" Height="600"
+  Title="AvaloniaOpenGLSimple - Rotating Cube">
+  <Border Name="ViewportBorder" Margin="8" Background="#aa11aa">
+    <!-- The OpenGL viewport will be assigned programmatically -->
+  </Border>
+</Window>
